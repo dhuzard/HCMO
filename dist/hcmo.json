@@ -3411,14 +3411,14 @@
       "dcterms:identifier": "https://doi.org/10.5281/zenodo.18925284",
       "dcterms:issued": {
         "@type": "xsd:date",
-        "@value": "2026-10-12"
+        "@value": "2026-12-23"
       },
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "dcterms:modified": {
         "@type": "xsd:date",
-        "@value": "2026-10-12"
+        "@value": "2026-12-23"
       },
       "dcterms:publisher": {
         "@id": "https://orcid.org/0000-0003-4820-7951"
@@ -3431,12 +3431,12 @@
       },
       "mod:status": "draft",
       "owl:priorVersion": {
-        "@id": "https://w3id.org/hcmo/ontology/hcm/0.3.0"
-      },
-      "owl:versionIRI": {
         "@id": "https://w3id.org/hcmo/ontology/hcm/0.4.1"
       },
-      "owl:versionInfo": "0.4.1",
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/hcmo/ontology/hcm/0.4.2"
+      },
+      "owl:versionInfo": "0.4.2",
       "schema:logo": {
         "@id": "https://raw.githubusercontent.com/dhuzard/HCMO/main/HCMO-logo3.png"
       },

@@ -5,6 +5,27 @@ track `owl:versionInfo` of the ontology (`https://w3id.org/hcmo/ontology/hcm`).
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-23
+
+Patch release. No HCMO class or property is added, removed or redefined, and no
+term moved. The paper describes 0.4.1.
+
+### Release
+
+- `owl:versionIRI` `…/hcm/0.4.2`, `owl:versionInfo "0.4.2"`, `owl:priorVersion`
+  `…/hcm/0.4.1`; `dcterms:issued` and `dcterms:modified` set to the release date.
+  `hcmo.yaml`, the competency-question index, `CITATION.cff`, the contribution
+  form and the version-bearing documentation follow. `mod:status` stays `"draft"`.
+- First release whose tag contains `vocabularies/modality.ttl` and
+  `vocabularies/sensor-technology.ttl`. They stay outside the release manifest
+  and are not release assets; the documentation site serves them from the tag.
+- `CITATION.cff` cites the concept DOI until Zenodo mints the 0.4.2 version DOI;
+  the 0.4.1 version DOI is kept as an identifier.
+- HCM Recording Minimal v1 (draft): source pins moved to 0.4.2; its fields,
+  policies and fixtures are unchanged.
+- The public SPARQL endpoint serves one release at a time: `/hcmo-0.4.2`
+  replaces `/hcmo-0.4.1`; `/hcmo` keeps its address.
+
 ### Added
 
 - Submission metadata for all eight manuscript authors, including supplied

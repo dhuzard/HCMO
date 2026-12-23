@@ -27,8 +27,8 @@ but it runs anywhere Docker does.
       `…/examples/hcmo-user-submission`, `…/examples/hcmo-isa-hcmo-bridge` (the
       three positive examples)
     - `https://w3id.org/hcmo/graph/vocab/{file-format,data-access-method,vendor,system,modality,sensor-technology}`
-  - `/hcmo-<version>` (today `/hcmo-0.4.1`): the same database under a
-    version-qualified, citable name, so a query written against `/hcmo-0.4.1`
+  - `/hcmo-<version>` (today `/hcmo-0.4.2`): the same database under a
+    version-qualified, citable name, so a query written against `/hcmo-0.4.2`
     states which release it was run on. The image serves the release it was
     built from, under both names; it does not carry earlier releases (see
     "Release procedure").
@@ -95,7 +95,7 @@ browser without a query lands on the query page of `/hcmo`.
 | UI | `http://<host>/` |
 | UI, query page of a dataset | `http://<host>/#/dataset/hcmo/query` |
 | SPARQL endpoint, reference graph | `http://<host>/hcmo/sparql` |
-| SPARQL endpoint, frozen release | `http://<host>/hcmo-0.4.1/sparql` |
+| SPARQL endpoint, frozen release | `http://<host>/hcmo-0.4.2/sparql` |
 | SPARQL endpoint, systems catalogue | `http://<host>/hcm-systems/sparql` |
 | Graph store (read), per dataset | `http://<host>/<dataset>/get` |
 | Health | `http://<host>/$/ping` |
@@ -179,12 +179,12 @@ inputs and runs `tooling/run_cqs.py` against the container (12/12 expected on
 1. Release HCMO as usual (tag `v0.5.0`, GitHub release published).
 2. The `release: published` event triggers `sparql-deploy.yml`, which builds
    the image on Clever Cloud from the tagged sources. `/hcmo` and `/hcmo-0.5.0`
-   now hold the 0.5.0 data; `/hcmo-0.4.1` is no longer served by this image.
+   now hold the 0.5.0 data; `/hcmo-0.4.2` is no longer served by this image.
 3. The workflow then runs the post-deploy check against `CLEVER_SPARQL_URL`.
 4. After the release, `/hcmo` answers with 0.5.0 data; `/hcmo-0.5.0` is the
    citable name of that release.
 
-Keeping earlier releases online next to the current one (`/hcmo-0.4.1` after
+Keeping earlier releases online next to the current one (`/hcmo-0.4.2` after
 0.5.0) is a deliberate follow-up, not something this image does: it would load
 each earlier release's `hcmo.ttl` and examples from that release's GitHub
 assets at build time, which needs a per-release manifest of those files. Until

@@ -42,13 +42,16 @@ authors:
     orcid: "https://orcid.org/0000-0003-4820-7951"
     email: "damien.huzard@gmail.com"
     affiliation: "Neuronautix, Montpellier, France"
-version: 0.4.1
-date-released: 2026-10-12
-doi: 10.5281/zenodo.23315766
+version: 0.4.2
+date-released: 2026-12-23
+doi: 10.5281/zenodo.18925284
 identifiers:
   - type: doi
     value: 10.5281/zenodo.18925284
     description: Zenodo concept DOI for all HCMO versions
+  - type: doi
+    value: 10.5281/zenodo.23315766
+    description: Zenodo version DOI of HCMO 0.4.1
   - type: doi
     value: 10.5281/zenodo.22208202
     description: Zenodo version DOI of HCMO 0.3.0
