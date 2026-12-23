@@ -1,37 +1,37 @@
 profile_id: hcm-recording-minimal
 version: '1'
 status: engineering draft; pending expert review
-source_commit: 4cc95afbf826400cf1fc113aef521061c687c111
+source_commit: 52e8d2b40b869895f0c9d69491d14daf4c1946f6
 missing_semantics: Absent means not supplied; null and empty values are invalid. Each
   count is per stated entity, not per study. No inference from absence.
 sources:
   ontology:
     path: dist/hcmo.ttl
-    version: 0.4.1
-    sha256: 3c8919703638e081495f8e729e3b5048bda6c2920caf29b2950e30b897c64bb3
+    version: 0.4.2
+    sha256: 843979255f5942c6556265c10450aa4863a3a770da2ace45435161ddf3f4eb90
   manifest:
     path: hcmo.yaml
-    version: 0.4.1
-    sha256: 256dc005768cf1cb40850dcf5e0537d9b3768699061dc552af0d825591f6cde3
+    version: 0.4.2
+    sha256: ee7c7c2473c887583a98c78f6e59f756beca98db6a6fffbfa8a95e7014d344f5
   external:
     path: external-vocabularies.yaml
-    version: repository@4cc95afbf826400cf1fc113aef521061c687c111
+    version: repository@52e8d2b40b869895f0c9d69491d14daf4c1946f6
     sha256: 3066a41f7d1fee5ecbb3aba94ef8d79f5b248d836293b408b6933757f13e2b5c
   modality:
     path: vocabularies/modality.ttl
-    version: repository@4cc95afbf826400cf1fc113aef521061c687c111
+    version: repository@52e8d2b40b869895f0c9d69491d14daf4c1946f6
     sha256: 5ad46a9750653fd9a8380d391264a85427b648f03d989d2d846dc11c63497666
   technology:
     path: vocabularies/sensor-technology.ttl
-    version: repository@4cc95afbf826400cf1fc113aef521061c687c111
+    version: repository@52e8d2b40b869895f0c9d69491d14daf4c1946f6
     sha256: 792598b222aee2ad3d9cee3ca0ed5aa2ca3793f50a6ea9dbae97c4cf63de8b56
   context:
     path: ontology/context.jsonld
-    version: 0.4.1
+    version: 0.4.2
     sha256: dc99514141167274b8820e8d488ced43b985a3e5992d185ab7d640dfce9721d3
   core_shapes:
     path: shapes/hcm-shapes.ttl
-    version: 0.4.1
+    version: 0.4.2
     sha256: f67d93925fdd163d505c9e053e0254e7f3183a341b77dba0e43c752c757963f3
 fields:
   enclosure_identifier:
