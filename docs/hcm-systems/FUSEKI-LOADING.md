@@ -21,7 +21,7 @@ was built from:
 | Dataset | SPARQL endpoint |
 |---|---|
 | `/hcmo` (reference graph) | `https://w3id.org/hcmo/sparql`, which redirects to `https://sparql.hcmo.metadatapp.net/hcmo/sparql` |
-| `/hcmo-0.4.1` (same data, release-qualified name) | `https://sparql.hcmo.metadatapp.net/hcmo-0.4.1/sparql` |
+| `/hcmo-0.4.2` (same data, release-qualified name) | `https://sparql.hcmo.metadatapp.net/hcmo-0.4.2/sparql` |
 | `/hcm-systems` (catalogue and submissions) | `https://sparql.hcmo.metadatapp.net/hcm-systems/sparql` |
 
 Each dataset uses the union of its named graphs as the default graph. The

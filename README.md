@@ -23,7 +23,7 @@ JSON-LD context.
 | **Ontology IRI**          | `https://w3id.org/hcmo/ontology/hcm`                                                      |
 | **Base namespace**        | `https://w3id.org/hcmo/ontology/hcm#`                                                     |
 | **Module sub-namespaces** | `…/hcm/bio#`, `…/hcm/env#`, `…/hcm/obs#`, `…/hcm/tech#`                             |
-| **Version**               | `0.4.1` (versionIRI `…/hcm/0.4.1`)                                                     |
+| **Version**               | `0.4.2` (versionIRI `…/hcm/0.4.2`)                                                     |
 | **Prefix**                | `hcm`                                                                                     |
 | **License**               | CC BY 4.0                                                                                   |
 | **Logo**                  | [`HCMO-logo3.png`](HCMO-logo3.png)                                                        |
@@ -128,7 +128,7 @@ same image runs locally with
 
 - `/hcmo`: the reference evaluation graph of the twelve competency questions
   (ontology, three positive examples, six SKOS vocabularies, union default graph).
-- `/hcmo-0.4.1`: the same data under a version-qualified, citable name (the release the image was built from).
+- `/hcmo-0.4.2`: the same data under a version-qualified, citable name (the release the image was built from).
 - `/hcm-systems`: exploration dataset with the HCM systems catalogue.
 - Web UI: <https://sparql.hcmo.metadatapp.net/#/dataset/hcmo/query>.
 - SPARQL endpoint: `https://sparql.hcmo.metadatapp.net/hcmo/sparql` (query service
@@ -164,7 +164,7 @@ definitions (see `docs/MISSING-DEFINITIONS.md`) render with empty descriptions.
 
 ## Status & known issues
 
-HCMO `0.4.1` is the current published, citable modular release of the early
+HCMO `0.4.2` is the current published, citable modular release of the early
 Chowlk-derived term set. Its ontology metadata retains `mod:status "draft"` as
 the model-maturity label; this does not negate publication of the immutable
 versioned release. Active classes and properties have labels, textual definitions, explicit

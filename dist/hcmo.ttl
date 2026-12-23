@@ -79,18 +79,18 @@ schema:logo a owl:AnnotationProperty .
         <https://orcid.org/0000-0003-4820-7951>,
         <https://orcid.org/0009-0008-2489-8106> ;
     dcterms:identifier "https://doi.org/10.5281/zenodo.18925284" ;
-    dcterms:issued "2026-10-12"^^xsd:date ;
+    dcterms:issued "2026-12-23"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-12"^^xsd:date ;
+    dcterms:modified "2026-12-23"^^xsd:date ;
     dcterms:publisher <https://orcid.org/0000-0003-4820-7951> ;
     dcterms:source <https://github.com/dhuzard/HCMO> ;
     bibo:authorList ( <https://orcid.org/0009-0008-2489-8106> <https://orcid.org/0000-0003-2204-2466> <https://orcid.org/0000-0002-6085-6818> <https://orcid.org/0000-0002-2923-9790> <https://orcid.org/0000-0002-3914-6483> <https://orcid.org/0000-0001-9853-5668> <https://orcid.org/0000-0002-9116-6692> <https://orcid.org/0000-0003-4820-7951> ) ;
     bibo:doi "10.5281/zenodo.18925284" ;
     vann:preferredNamespacePrefix "hcm" ;
     vann:preferredNamespaceUri "https://w3id.org/hcmo/ontology/hcm#" ;
-    owl:priorVersion <https://w3id.org/hcmo/ontology/hcm/0.3.0> ;
-    owl:versionIRI <https://w3id.org/hcmo/ontology/hcm/0.4.1> ;
-    owl:versionInfo "0.4.1" ;
+    owl:priorVersion <https://w3id.org/hcmo/ontology/hcm/0.4.1> ;
+    owl:versionIRI <https://w3id.org/hcmo/ontology/hcm/0.4.2> ;
+    owl:versionInfo "0.4.2" ;
     schema:logo <https://raw.githubusercontent.com/dhuzard/HCMO/main/HCMO-logo3.png> ;
     mod:createdWith <https://chowlk.linkeddata.es/> ;
     mod:status "draft" .

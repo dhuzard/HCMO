@@ -27,6 +27,37 @@
     <rdf:first rdf:resource="https://w3id.org/hcmo/ontology/hcm/tech#Sensor"/>
     <rdf:rest rdf:nodeID="cb1670570fa18e53b731cf3cb6172cdc551e512e91ddaf4cdeb69020b6290a5baf7"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/hcmo/ontology/hcm">
+    <dc:description>Ontology for home-cage monitoring of laboratory animals</dc:description>
+    <dc:title>Home-Cage Monitoring Ontology</dc:title>
+    <dcterms:bibliographicCitation>The Home-Cage Monitoring Ontology (HCMO). Zenodo. https://doi.org/10.5281/zenodo.18925284</dcterms:bibliographicCitation>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-03-09</dcterms:created>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0001-9853-5668"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-2923-9790"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-3914-6483"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-6085-6818"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-9116-6692"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0003-2204-2466"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0003-4820-7951"/>
+    <dcterms:creator rdf:resource="https://orcid.org/0009-0008-2489-8106"/>
+    <dcterms:identifier>https://doi.org/10.5281/zenodo.18925284</dcterms:identifier>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-23</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-23</dcterms:modified>
+    <dcterms:publisher rdf:resource="https://orcid.org/0000-0003-4820-7951"/>
+    <dcterms:source rdf:resource="https://github.com/dhuzard/HCMO"/>
+    <bibo:authorList rdf:nodeID="cb161e6cfcc8da77e2e01d8fa448d0754582de4c5e4b319740b99964333f98b7001"/>
+    <bibo:doi>10.5281/zenodo.18925284</bibo:doi>
+    <vann:preferredNamespacePrefix>hcm</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/hcmo/ontology/hcm#</vann:preferredNamespaceUri>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:priorVersion rdf:resource="https://w3id.org/hcmo/ontology/hcm/0.4.1"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/hcmo/ontology/hcm/0.4.2"/>
+    <owl:versionInfo>0.4.2</owl:versionInfo>
+    <schema:logo rdf:resource="https://raw.githubusercontent.com/dhuzard/HCMO/main/HCMO-logo3.png"/>
+    <mod:createdWith rdf:resource="https://chowlk.linkeddata.es/"/>
+    <mod:status>draft</mod:status>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/hcmo/ontology/hcm/obs#hasInitiator">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:comment>Relates a directed behavior observation to the subject that performs or initiates the behavior, such as the animal that approaches, follows, or escapes.</rdfs:comment>
@@ -504,37 +535,6 @@
   <rdf:Description rdf:nodeID="cb17ad6286b123b9fa07137bf966c553f1814948a54e422ad0586fa744f575f091e">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <owl:unionOf rdf:nodeID="cb21870ee82ce783ebdca34267fd335871de6f21e0af22ac245a5514db72e04ba56"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/hcmo/ontology/hcm">
-    <dc:description>Ontology for home-cage monitoring of laboratory animals</dc:description>
-    <dc:title>Home-Cage Monitoring Ontology</dc:title>
-    <dcterms:bibliographicCitation>The Home-Cage Monitoring Ontology (HCMO). Zenodo. https://doi.org/10.5281/zenodo.18925284</dcterms:bibliographicCitation>
-    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-03-09</dcterms:created>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0001-9853-5668"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-2923-9790"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-3914-6483"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-6085-6818"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-9116-6692"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0003-2204-2466"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0000-0003-4820-7951"/>
-    <dcterms:creator rdf:resource="https://orcid.org/0009-0008-2489-8106"/>
-    <dcterms:identifier>https://doi.org/10.5281/zenodo.18925284</dcterms:identifier>
-    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-12</dcterms:issued>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-12</dcterms:modified>
-    <dcterms:publisher rdf:resource="https://orcid.org/0000-0003-4820-7951"/>
-    <dcterms:source rdf:resource="https://github.com/dhuzard/HCMO"/>
-    <bibo:authorList rdf:nodeID="cb161e6cfcc8da77e2e01d8fa448d0754582de4c5e4b319740b99964333f98b7001"/>
-    <bibo:doi>10.5281/zenodo.18925284</bibo:doi>
-    <vann:preferredNamespacePrefix>hcm</vann:preferredNamespacePrefix>
-    <vann:preferredNamespaceUri>https://w3id.org/hcmo/ontology/hcm#</vann:preferredNamespaceUri>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <owl:priorVersion rdf:resource="https://w3id.org/hcmo/ontology/hcm/0.3.0"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/hcmo/ontology/hcm/0.4.1"/>
-    <owl:versionInfo>0.4.1</owl:versionInfo>
-    <schema:logo rdf:resource="https://raw.githubusercontent.com/dhuzard/HCMO/main/HCMO-logo3.png"/>
-    <mod:createdWith rdf:resource="https://chowlk.linkeddata.es/"/>
-    <mod:status>draft</mod:status>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/hcmo/ontology/hcm#Structural&amp;LocationTable">
     <dcterms:isReplacedBy rdf:resource="https://w3id.org/hcmo/ontology/hcm/obs#LocationResultTable"/>

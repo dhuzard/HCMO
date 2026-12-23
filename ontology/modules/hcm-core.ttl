@@ -1,4 +1,4 @@
-# HCMO 0.4.1 — core — the MonitoredEnclosure hub + reused-vocabulary scaffolding + ontology header
+# HCMO 0.4.2 — core — the MonitoredEnclosure hub + reused-vocabulary scaffolding + ontology header
 # Promoted after expert review; see docs/paper/MODULE-MAP.md. Namespace policy: …/hcm#.
 #
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
@@ -83,14 +83,14 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
         <https://orcid.org/0000-0003-4820-7951>,
         <https://orcid.org/0009-0008-2489-8106> ;
     dcterms:identifier "https://doi.org/10.5281/zenodo.18925284" ;
-    dcterms:issued "2026-10-12"^^xsd:date ;
+    dcterms:issued "2026-12-23"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-10-12"^^xsd:date ;
+    dcterms:modified "2026-12-23"^^xsd:date ;
     dcterms:publisher <https://orcid.org/0000-0003-4820-7951> ;
     dcterms:source <https://github.com/dhuzard/HCMO> ;
-    owl:priorVersion <https://w3id.org/hcmo/ontology/hcm/0.3.0> ;
-    owl:versionIRI <https://w3id.org/hcmo/ontology/hcm/0.4.1> ;
-    owl:versionInfo "0.4.1" ;
+    owl:priorVersion <https://w3id.org/hcmo/ontology/hcm/0.4.1> ;
+    owl:versionIRI <https://w3id.org/hcmo/ontology/hcm/0.4.2> ;
+    owl:versionInfo "0.4.2" ;
     schema:logo <https://raw.githubusercontent.com/dhuzard/HCMO/main/HCMO-logo3.png> ;
     mod:createdWith <https://chowlk.linkeddata.es/> ;
     mod:status "draft" ;
