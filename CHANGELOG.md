@@ -5,6 +5,11 @@ track `owl:versionInfo` of the ontology (`https://w3id.org/hcmo/ontology/hcm`).
 
 ## [Unreleased]
 
+### Changed
+
+- Recorded the Zenodo version DOI of 0.4.2, `10.5281/zenodo.25570983`, in
+  `CITATION.cff` and the README; the 0.4.2 release checklist is complete.
+
 ## [0.4.2] - 2026-12-23
 
 Patch release. No HCMO class or property is added, removed or redefined, and no

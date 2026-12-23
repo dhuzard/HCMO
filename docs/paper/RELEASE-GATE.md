@@ -1,6 +1,6 @@
 # Paper-matching release gate
 
-## 0.4.2 (prepared 2026-12-23; not the paper's version)
+## 0.4.2 (published 2026-12-23; not the paper's version)
 
 The submitted manuscript describes 0.4.1 and is not changed. 0.4.2 publishes
 the changes made on `main` since 0.4.1: ontology creator metadata, the
@@ -8,12 +8,14 @@ corrected `hcm:RejectedTimelessStateShape`, one competency-question prefix, and
 the modality and sensor-technology SKOS vocabularies. No HCMO class or property
 is added, removed or redefined.
 
-- [ ] Tag `v0.4.2` on the final release commit on `main`; check that
+- [x] Tag `v0.4.2` on the final release commit on `main`; check that
       `git show v0.4.2:hcmo.yaml` says `version: 0.4.2` before pushing the tag.
-- [ ] Download one release asset and confirm `owl:versionInfo "0.4.2"`.
-- [ ] Confirm that `…/hcm/0.4.2`, `https://w3id.org/hcmo/id/vocab/modality` and
+      (Merge commit `ea55f33`, PR #70.)
+- [x] Download one release asset and confirm `owl:versionInfo "0.4.2"`.
+- [x] Confirm that `…/hcm/0.4.2`, `https://w3id.org/hcmo/id/vocab/modality` and
       `https://w3id.org/hcmo/id/vocab/sensor-technology` resolve.
-- [ ] Record the Zenodo 0.4.2 version DOI in `CITATION.cff` and the README.
+- [x] Record the Zenodo 0.4.2 version DOI, `10.5281/zenodo.25570983`, in
+      `CITATION.cff` and the README.
 
 ## 0.4.1 (published 2026-10-12; the paper's version)
 
